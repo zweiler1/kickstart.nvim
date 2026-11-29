@@ -1081,6 +1081,9 @@ require('lazy').setup({
           or vim.bo[bufnr].filetype == 'css'
           or vim.bo[bufnr].filetype == 'ts'
           or vim.bo[bufnr].filetype == 'tsx'
+          or vim.bo[bufnr].filetype == 'nix'
+          or vim.bo[bufnr].filetype == 'md'
+          or vim.bo[bufnr].filetype == 'toml'
         then
           return {
             timeout_ms = 500,
@@ -1092,6 +1095,8 @@ require('lazy').setup({
         lua = { 'stylua' },
         zig = { 'zig' },
         tsx = { 'typescript-tools' },
+        nix = { 'nixfmt' },
+        toml = { 'tombi' },
         -- Conform can also run multiple formatters sequentially
         -- python = { "isort", "black" },
         --
